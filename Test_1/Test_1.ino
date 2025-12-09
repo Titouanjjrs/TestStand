@@ -3,7 +3,7 @@
 Stand_ESC stand_esc(9);
 Stand_ACS stand_acs(A1, ACS712_30A);
 
-double Kp = 6.5, Ki = 2.9, Kd = 0.08;
+double Kp = 4, Ki = 2.9, Kd = 0.08;
 Stand_PID stand_pid(Kp, Ki, Kd);
 Stand_Loadcell stand_loadcell;
 

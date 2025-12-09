@@ -74,8 +74,8 @@ void Stand_PID::monitor_and_compute(Stand_ESC* esc, Stand_ACS* acs, Stand_Loadce
             esc->write(ESC_MIN_ANGLE + current_output);
         }
 
-        if (current_windowed_average >= (current_setpoint - 0.15) &&
-            current_windowed_average <= current_setpoint + 0.05)
+        if (current_windowed_average >= (current_setpoint - 0.35) &&
+            current_windowed_average <= current_setpoint - 0.1)
         {
             if (++nearCount >= 10) {
                 pwmLocked = true;
