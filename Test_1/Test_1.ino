@@ -13,9 +13,9 @@ Stand_ESC stand_esc(9);
 Stand_ACS stand_acs(A1, ACS712_30A);
 
  // Tuning
-        double Kp = 6.5; // 1.8
-        double Ki = 2.9; // 2.2
-        double Kd = 0.08; // 0.2
+        double Kp = 1.5; // 1.8
+        double Ki = 1; // 2.2
+        double Kd = 0; // 0.2
 
        
 Stand_PID stand_pid(Kp, Ki, Kd);
@@ -37,7 +37,7 @@ void setup()
 
   stand_pid.start(&stand_acs);
 
-  stand_pid.set_setpoint(15);
+  stand_pid.set_setpoint(14.9);
 
   Serial.println("Ready.");
   
